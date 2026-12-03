@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+
+# Node-RED user data
+nodered/data/
+
+# Database data
+mariadb_data/
+mysql_data/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
