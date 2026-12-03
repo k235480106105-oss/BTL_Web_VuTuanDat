@@ -1,4 +1,24 @@
-# Environment variables and secrets
+# Secrets
+.env
+
+# Database data
+mariadb_data/
+
+# Node-RED data and credentials
+nodered/data/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db# Environment variables and secrets
 .env
 
 # Node-RED user data
